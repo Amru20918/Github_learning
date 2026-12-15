@@ -1,0 +1,6 @@
+git init
+git status testing.py
+git add testing.py
+git restore --staged first.py
+git rm --cached testing.py
+git commit -m "..."
